@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: rgb(192, 153, 228);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#clockContainer{
+    position: relative;
+    /* margin: auto; */
+    /* border: 2px solid black; */
+    background: url(clock.png) no-repeat;
+    height: 40vw;
+    width: 40vw;
+    background-size: 100%;
+}
+#hour, #minute, #second{
+    position: absolute;
+    background-color: rgb(211, 180, 247);
+    border: 0.25px solid black;
+    border-radius: 5px;
+    transform-origin: bottom ;
+}
+
+#hour{
+    width: 1.6%;
+    height: 26%;
+    top: 24%;
+    left: 49%;
+    /* display:  none; */
+}
+#minute{
+    width: 1.4%;
+    height: 31%;
+    top: 19%;
+    left: 49%;
+    /* display: none; */
+}
+#second{
+    width: 1%;
+    height: 35%;
+    top: 15%;
+    left: 49.3%;
+    /* display: none; */
+}
